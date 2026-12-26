@@ -15,8 +15,3 @@ chmod +x scripts/*.sh
 ./scripts/sum_n.sh 10
 ./scripts/max_number.sh 2 9 4 11
 ```
-
-Các script quản trị cần quyền root. Chỉ chạy trong máy ảo/lab do bạn quản lý.
-
-## 
-Các thao tác phân vùng, mount, quota, DHCP, NFS, đổi IP, route và bootloader có thể làm mất dữ liệu hoặc mất kết nối. Dùng máy ảo có snapshot; không chạy lệnh phá hủy trên máy thật.
